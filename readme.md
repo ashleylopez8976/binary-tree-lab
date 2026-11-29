@@ -63,6 +63,7 @@ This file contains unit tests to validate your implementations. You do not need 
    ```bash
    git clone https://github.com/your-org/binary-tree-lab.git
    cd binary-tree-lab
+   ```
 
 ## Open and Run
 
